@@ -1,0 +1,139 @@
+{
+  "id": "f33e2d5e-a6eb-48c0-aa04-2d925b1ffb99",
+  "title": "Pokemon card sales/ecommerce bend — Pokemon card sales/ecommerce bend — Pokemon card sales/ecommerce bend",
+  "slug": "pokemon-card-sales-ecommerce-bend",
+  "primaryKeyword": "pokemon card sales/ecommerce bend",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Order in Bend Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to buy, sell, or appraise Pokemon cards in Bend? Reach out to Poki Cards for expert service and verified products."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards provides complete pokemon card sales/ecommerce bend services, including online ordering, local pickup, and fast shipping throughout Bend and Central Oregon.",
+        "question": "Do you offer Pokemon card sales and ecommerce in Bend?"
+      },
+      {
+        "answer": "Absolutely. Every card is verified for authenticity and graded for condition by our experienced team before it ships or is made available for pickup in Bend.",
+        "question": "Are the cards you sell authentic?"
+      },
+      {
+        "answer": "Yes. We buy collections of all sizes in the Bend area. Contact us for a free appraisal and a fair, market-based offer.",
+        "question": "Can I sell my Pokemon collection to Poki Cards in Bend?"
+      },
+      {
+        "answer": "Most Bend orders ship within one business day, and local pickup options are available for same-day collection on in-stock items.",
+        "question": "How fast is delivery for Bend orders?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon card sales/ecommerce bend",
+      "subheadline": "Poki Cards brings trusted Pokemon card sales and ecommerce to Bend, Oregon. Shop verified singles, sealed products, and collections with confidence."
+    },
+    "slots": {
+      "intro": "Looking for reliable pokemon card sales/ecommerce bend collectors can count on? Poki Cards serves Bend with authentic Pokemon TCG products, transparent pricing, and fast shipping throughout Central Oregon.",
+      "process": "Browse our online catalog, place your order, and choose convenient delivery or local pickup in Bend. Every card is inspected, sleeved, and shipped with care before it reaches your door.",
+      "serviceScope": "Our pokemon card sales/ecommerce bend services include single card sales, sealed booster boxes, graded card acquisitions, collection appraisals, and secure online ordering with local pickup options in Bend.",
+      "whyItMatters": "Buying Pokemon cards online can be risky. Poki Cards eliminates the guesswork with verified authenticity checks, detailed condition grading, and a satisfaction guarantee on every Bend order.",
+      "localExpertise": "As Bend's dedicated Pokemon card destination, we understand the local collecting community. From casual fans to competitive players, our team helps Central Oregon collectors find the cards they need at fair market prices.",
+      "serviceAreaNote": "Poki Cards proudly serves Bend and surrounding Central Oregon communities including Redmond, Sisters, and La Pine with dependable Pokemon card ecommerce."
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Cards",
+        "description": "Every Pokemon card sold in Bend is authenticated and condition-graded by our expert team before listing or shipping."
+      },
+      {
+        "title": "Full Ecommerce Catalog",
+        "description": "Shop singles, booster boxes, elite trainer boxes, and graded cards online with real-time inventory and transparent Bend pricing."
+      },
+      {
+        "title": "Local Bend Pickup",
+        "description": "Order online and pick up in Bend, or choose fast tracked shipping anywhere in Central Oregon."
+      },
+      {
+        "title": "Collection Appraisals",
+        "description": "Get expert valuations for your Pokemon collection from Bend's trusted TCG specialists, whether buying or selling."
+      }
+    ],
+    "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F545cafaa4ca7b68f.jpg"
+  },
+  "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F545cafaa4ca7b68f.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon card sales/ecommerce bend — Pokemon card sales/ecommerce bend — Pokemon card sales/ecommerce bend",
+    "firstH2": "Why Choose Our Pokemon card sales/ecommerce bend Solutions",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-bend",
+        "name": "Pokemon card sales/ecommerce bend — Pokemon card sales/ecommerce bend — Pokemon card sales/ecommerce bend",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Looking for expert pokemon card sales/ecommerce bend? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+        "serviceType": "pokemon card sales/ecommerce bend"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you offer Pokemon card sales and ecommerce in Bend?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards provides complete pokemon card sales/ecommerce bend services, including online ordering, local pickup, and fast shipping throughout Bend and Central Oregon.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are the cards you sell authentic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Every card is verified for authenticity and graded for condition by our experienced team before it ships or is made available for pickup in Bend.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I sell my Pokemon collection to Poki Cards in Bend?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We buy collections of all sizes in the Bend area. Contact us for a free appraisal and a fair, market-based offer.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How fast is delivery for Bend orders?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most Bend orders ship within one business day, and local pickup options are available for same-day collection on in-stock items.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Looking for expert pokemon card sales/ecommerce bend? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today."
+      }
+    ],
+    "metaTitle": "Pokemon card sales/ecommerce bend | Poki Cards",
+    "keywordDensity": 3.69,
+    "primaryKeyword": "pokemon card sales/ecommerce bend",
+    "metaDescription": "Looking for expert pokemon card sales/ecommerce bend? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-27T19:45:14.869Z"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "13050b87-4eeb-4b97-9df8-db034f1cd30b",
+  "title": "Pokemon card sales/ecommerce springfield — Pokemon card sales/ecommerce springfield — Pokemon card sales/ecommerce springfield",
+  "slug": "pokemon-card-sales-ecommerce-springfield",
+  "primaryKeyword": "pokemon card sales/ecommerce springfield",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Springfield Pokemon Card Order Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to grow your collection? Reach out to Poki Cards for trusted pokemon card sales/ecommerce springfield and shop verified inventory with confidence."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships all ecommerce orders directly to Springfield and throughout Lane County, with careful packaging and tracking on every order.",
+        "question": "Do you ship Pokemon cards to Springfield, Oregon?"
+      },
+      {
+        "answer": "Our Springfield ecommerce catalog includes sealed booster boxes, packs, ETBs, single cards, holos, and graded cards across modern and select vintage sets.",
+        "question": "What kinds of Pokemon cards can I buy online from Poki Cards?"
+      },
+      {
+        "answer": "Every card in our pokemon card sales/ecommerce springfield inventory is verified for authenticity and condition before it's listed or shipped.",
+        "question": "How do I know the cards are authentic?"
+      },
+      {
+        "answer": "Absolutely. Contact our team through the /contact page and a Poki Cards specialist will help you find the right cards for your Springfield collection.",
+        "question": "Can I get help choosing cards for my collection?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon card sales/ecommerce springfield",
+      "subheadline": "Poki Cards brings trusted pokemon card sales/ecommerce springfield to collectors and players across Springfield, Oregon. Shop verified cards with fast, secure online ordering."
+    },
+    "slots": {
+      "intro": "Springfield collectors deserve a source they can trust. Poki Cards delivers pokemon card sales/ecommerce springfield with authenticated inventory, transparent pricing, and a seamless online shopping experience for every collector in the area.",
+      "closing": "Whether you're hunting rare holos, completing a master set, or investing in sealed product, Poki Cards is Springfield's trusted partner for pokemon card sales and ecommerce.",
+      "process": "Ordering from Poki Cards is simple: browse our verified online catalog, select your cards, and check out securely. Every Springfield order is carefully inspected, professionally packaged, and shipped quickly so your collection keeps growing.",
+      "serviceArea": "Poki Cards proudly serves Springfield and the greater Eugene-Springfield area in Oregon, offering reliable ecommerce pokemon card sales to collectors throughout Lane County and beyond.",
+      "localExpertise": "As a dedicated Oregon-based card shop, Poki Cards understands the Springfield collecting community. From sealed booster boxes to graded singles, our ecommerce platform makes it easy to browse, order, and receive premium Pokemon cards without leaving home."
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Inventory",
+        "description": "Every card sold through our Springfield ecommerce store is inspected for authenticity and condition, so you can buy Pokemon cards with total confidence."
+      },
+      {
+        "title": "Fast Secure Online Ordering",
+        "description": "Our ecommerce platform makes pokemon card sales in Springfield effortless — browse, order, and track your shipment in minutes."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Springfield customers get responsive, knowledgeable support from real collectors who understand the Pokemon TCG market in Oregon."
+      },
+      {
+        "title": "Competitive Local Pricing",
+        "description": "We keep pricing fair and transparent on sealed product, singles, and graded cards for every Springfield collector."
+      }
+    ],
+    "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F1d94c7642226e69b.jpg"
+  },
+  "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F1d94c7642226e69b.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon card sales/ecommerce springfield — Pokemon card sales/ecommerce springfield — Pokemon card sales/ecommerce springfield",
+    "firstH2": "Why Choose Our Pokemon card sales/ecommerce springfield Solutions",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-springfield",
+        "name": "Pokemon card sales/ecommerce springfield — Pokemon card sales/ecommerce springfield — Pokemon card sales/ecommerce springfield",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Looking for expert pokemon card sales/ecommerce springfield? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+        "serviceType": "pokemon card sales/ecommerce springfield"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards to Springfield, Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships all ecommerce orders directly to Springfield and throughout Lane County, with careful packaging and tracking on every order.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What kinds of Pokemon cards can I buy online from Poki Cards?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our Springfield ecommerce catalog includes sealed booster boxes, packs, ETBs, single cards, holos, and graded cards across modern and select vintage sets.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I know the cards are authentic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every card in our pokemon card sales/ecommerce springfield inventory is verified for authenticity and condition before it's listed or shipped.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I get help choosing cards for my collection?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Contact our team through the /contact page and a Poki Cards specialist will help you find the right cards for your Springfield collection.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Looking for expert pokemon card sales/ecommerce springfield? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today."
+      }
+    ],
+    "metaTitle": "Pokemon card sales/ecommerce springfield | Poki Cards",
+    "keywordDensity": 4.62,
+    "primaryKeyword": "pokemon card sales/ecommerce springfield",
+    "metaDescription": "Looking for expert pokemon card sales/ecommerce springfield? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-27T19:45:48.490Z"
+}

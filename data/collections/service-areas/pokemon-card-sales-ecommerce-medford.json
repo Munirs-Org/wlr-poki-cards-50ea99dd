@@ -1,0 +1,138 @@
+{
+  "id": "2c2c0584-3275-47c4-a97d-9551a37c8f50",
+  "title": "Pokemon card sales/ecommerce medford — Pokemon card sales/ecommerce medford — Pokemon card sales/ecommerce medford",
+  "slug": "pokemon-card-sales-ecommerce-medford",
+  "primaryKeyword": "pokemon card sales/ecommerce medford",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Collection Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to experience the best pokemon card sales/ecommerce medford has to offer? Browse Poki Cards' inventory or reach out to our team for personalized help finding the cards you need."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships all ecommerce orders to Medford and throughout Oregon, with protective packaging and tracking included on every shipment.",
+        "question": "Do you ship Pokemon cards to Medford?"
+      },
+      {
+        "answer": "Our ecommerce store features Pokemon TCG singles, booster packs, booster boxes, elite trainer boxes, and graded cards for Medford collectors and players.",
+        "question": "What Pokemon products can I buy online?"
+      },
+      {
+        "answer": "Absolutely. Every card is verified for authenticity and described honestly, so Medford customers know exactly what condition to expect on arrival.",
+        "question": "Are your cards authentic and accurately graded?"
+      },
+      {
+        "answer": "Simply browse our online catalog, add items to your cart, and check out securely. Need help? Contact us through our /contact page and we'll assist you.",
+        "question": "How do I place an order from Medford?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon card sales/ecommerce medford",
+      "subheadline": "Poki Cards brings trusted Pokemon card sales and ecommerce to Medford collectors and players. Shop verified singles, sealed product, and graded cards with confidence."
+    },
+    "slots": {
+      "intro": "Looking for reliable pokemon card sales/ecommerce medford? Poki Cards serves Medford collectors with an easy online storefront, fast shipping, and a curated inventory of Pokemon TCG singles, booster packs, elite trainer boxes, and graded cards.",
+      "closing": "From casual collectors to serious investors, Poki Cards is Medford's dependable source for Pokemon card sales and ecommerce. Start browsing today and see why local collectors keep coming back.",
+      "process": "Browse our online catalog, add cards to your cart, and check out in minutes. Every Medford order is carefully inspected, sleeved, and shipped promptly with tracking so your cards arrive in the condition promised.",
+      "whyLocal": "As a dedicated Pokemon TCG retailer, Poki Cards combines deep product knowledge with honest grading standards. Medford buyers trust us for authentic product, fair market pricing, and responsive customer support on every order.",
+      "localService": "Our Medford customers enjoy seamless online ordering with transparent pricing and condition guarantees. Whether you're hunting a chase card or building a competitive deck, our ecommerce platform makes pokemon card sales/ecommerce medford simple and secure."
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Inventory",
+        "description": "Every card and sealed product sold to Medford customers is inspected for authenticity, so you never worry about counterfeits or misrepresented conditions."
+      },
+      {
+        "title": "Fast, Secure Ecommerce Shipping",
+        "description": "Orders ship quickly with protective packaging and tracking, ensuring your Pokemon cards arrive in Medford in mint condition."
+      },
+      {
+        "title": "Competitive Market Pricing",
+        "description": "Our singles and sealed product are priced against current market data, giving Medford collectors fair value on every purchase."
+      },
+      {
+        "title": "Dedicated Collector Support",
+        "description": "Questions about a card, set, or order? Our knowledgeable team responds promptly to help Medford buyers make confident decisions."
+      }
+    ],
+    "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F9f1a15489cebdf73.jpg"
+  },
+  "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F9f1a15489cebdf73.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon card sales/ecommerce medford — Pokemon card sales/ecommerce medford — Pokemon card sales/ecommerce medford",
+    "firstH2": "Why Choose Our Pokemon card sales/ecommerce medford Solutions",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-medford",
+        "name": "Pokemon card sales/ecommerce medford — Pokemon card sales/ecommerce medford — Pokemon card sales/ecommerce medford",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Looking for expert pokemon card sales/ecommerce medford? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+        "serviceType": "pokemon card sales/ecommerce medford"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards to Medford?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships all ecommerce orders to Medford and throughout Oregon, with protective packaging and tracking included on every shipment.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What Pokemon products can I buy online?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our ecommerce store features Pokemon TCG singles, booster packs, booster boxes, elite trainer boxes, and graded cards for Medford collectors and players.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are your cards authentic and accurately graded?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Every card is verified for authenticity and described honestly, so Medford customers know exactly what condition to expect on arrival.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I place an order from Medford?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Simply browse our online catalog, add items to your cart, and check out securely. Need help? Contact us through our /contact page and we'll assist you.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Looking for expert pokemon card sales/ecommerce medford? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today."
+      }
+    ],
+    "metaTitle": "Pokemon card sales/ecommerce medford | Poki Cards",
+    "keywordDensity": 3.56,
+    "primaryKeyword": "pokemon card sales/ecommerce medford",
+    "metaDescription": "Looking for expert pokemon card sales/ecommerce medford? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-27T19:45:34.896Z"
+}

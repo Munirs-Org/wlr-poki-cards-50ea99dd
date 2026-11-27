@@ -1,0 +1,138 @@
+{
+  "id": "496b8f2c-38fa-4ec0-8ef8-6c14a0c11f44",
+  "title": "Pokemon card sales/ecommerce portland — Pokemon card sales/ecommerce portland — Pokemon card sales/ecommerce portland",
+  "slug": "pokemon-card-sales-ecommerce-portland",
+  "primaryKeyword": "pokemon card sales/ecommerce portland",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Portland Pokemon Card Order Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to grow your collection? Browse Poki Cards' verified inventory or reach out to our Portland team for personalized help with your next purchase."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships to every Portland neighborhood and across Oregon, with most orders processed and dispatched within one business day.",
+        "question": "Do you ship Pokemon cards within Portland?"
+      },
+      {
+        "answer": "Our ecommerce catalog includes singles, sealed booster boxes and ETBs, graded slabs, and bulk lots for Portland collectors of every budget.",
+        "question": "What kinds of Pokemon cards can I buy online?"
+      },
+      {
+        "answer": "Each card is inspected for print quality, holo pattern, and condition before listing, so Portland customers receive only genuine Pokemon product.",
+        "question": "How do you verify card authenticity?"
+      },
+      {
+        "answer": "Absolutely. Portland collectors can contact us through our contact page to get a quote on collections, singles, and sealed product.",
+        "question": "Can I sell or trade cards with Poki Cards in Portland?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon card sales/ecommerce portland",
+      "subheadline": "Poki Cards brings trusted pokemon card sales/ecommerce to Portland collectors and players. Shop verified singles, sealed product, and graded cards with fast Oregon delivery."
+    },
+    "slots": {
+      "intro": "Portland collectors deserve a marketplace they can trust. Poki Cards delivers authentic Pokemon cards, transparent pricing, and dedicated client care to fans across Portland, Oregon.",
+      "closing": "Whether you're chasing a chase card or building a competitive deck, Poki Cards is Portland's reliable partner for pokemon card sales and ecommerce.",
+      "localSection": "Serving Portland neighborhoods from the Pearl District to Sellwood, Poki Cards ships quickly across Oregon and supports local collectors at every level.",
+      "processSection": "Browse our catalog, place your order online, and receive carefully packed cards at your Portland doorstep. Every purchase is verified for authenticity before it ships.",
+      "serviceOverview": "From rare singles and sealed booster boxes to graded slabs and complete set builds, our pokemon card sales/ecommerce platform serves Portland buyers with verified inventory and secure checkout."
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Inventory",
+        "description": "Every card sold through our Portland ecommerce store is inspected and verified so you never worry about fakes or reprints."
+      },
+      {
+        "title": "Fast Oregon Shipping",
+        "description": "Orders placed by Portland customers are packed securely and shipped quickly, with tracking on every package across Oregon."
+      },
+      {
+        "title": "Competitive Transparent Pricing",
+        "description": "Market-based pricing on singles, sealed product, and graded cards means Portland buyers always know they're getting fair value."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Our team answers questions about sets, conditions, and pulls, giving Portland collectors personalized support from browse to delivery."
+      }
+    ],
+    "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2Fc80ee1268ad5d97a.jpg"
+  },
+  "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2Fc80ee1268ad5d97a.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon card sales/ecommerce portland — Pokemon card sales/ecommerce portland — Pokemon card sales/ecommerce portland",
+    "firstH2": "Why Choose Our Pokemon card sales/ecommerce portland Solutions",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-portland",
+        "name": "Pokemon card sales/ecommerce portland — Pokemon card sales/ecommerce portland — Pokemon card sales/ecommerce portland",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Looking for expert pokemon card sales/ecommerce portland? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+        "serviceType": "pokemon card sales/ecommerce portland"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards within Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships to every Portland neighborhood and across Oregon, with most orders processed and dispatched within one business day.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What kinds of Pokemon cards can I buy online?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our ecommerce catalog includes singles, sealed booster boxes and ETBs, graded slabs, and bulk lots for Portland collectors of every budget.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do you verify card authenticity?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each card is inspected for print quality, holo pattern, and condition before listing, so Portland customers receive only genuine Pokemon product.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I sell or trade cards with Poki Cards in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Portland collectors can contact us through our contact page to get a quote on collections, singles, and sealed product.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Looking for expert pokemon card sales/ecommerce portland? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today."
+      }
+    ],
+    "metaTitle": "Pokemon card sales/ecommerce portland | Poki Cards",
+    "keywordDensity": 1.02,
+    "primaryKeyword": "pokemon card sales/ecommerce portland",
+    "metaDescription": "Looking for expert pokemon card sales/ecommerce portland? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-27T19:45:26.210Z"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "ceb8da0a-c596-40d2-9732-4abc62c657c3",
+  "title": "Pokemon card sales/ecommerce corvallis — Pokemon card sales/ecommerce corvallis — Pokemon card sales/ecommerce corvallis",
+  "slug": "pokemon-card-sales-ecommerce-corvallis",
+  "primaryKeyword": "pokemon card sales/ecommerce corvallis",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Order in Corvallis Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Ready to grow your collection? Contact Poki Cards for trusted pokemon card sales/ecommerce corvallis service and get expert help finding exactly what you need."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships all orders to Corvallis with careful packaging and tracking so your cards arrive in the condition promised.",
+        "question": "Do you ship Pokemon cards to Corvallis, Oregon?"
+      },
+      {
+        "answer": "We offer sealed products, individual singles, graded cards, and collectible sets suitable for players and collectors in Corvallis.",
+        "question": "What kinds of Pokemon cards can I buy through your ecommerce store?"
+      },
+      {
+        "answer": "Every card is inspected by our team before listing and again before shipping, following verified standards for grading and authenticity.",
+        "question": "How do you verify card authenticity and condition?"
+      },
+      {
+        "answer": "Absolutely. Visit our contact page and our team will help you find the right cards or answer any questions about your Corvallis order.",
+        "question": "Can I contact Poki Cards before placing an order?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Pokemon card sales/ecommerce corvallis",
+      "subheadline": "Poki Cards brings trusted Pokemon card sales and ecommerce to Corvallis, Oregon. Shop verified cards with fast shipping and dedicated local support."
+    },
+    "slots": {
+      "intro": "Looking for reliable pokemon card sales/ecommerce corvallis collectors can count on? Poki Cards serves Corvallis with a curated inventory of sealed products, singles, and graded cards backed by verified authenticity standards.",
+      "localSection": "Corvallis collectors and players deserve a source that understands the local community. Poki Cards combines deep Pokemon TCG expertise with a seamless ecommerce experience, serving fans across Corvallis and the greater Oregon area.",
+      "trustSection": "From casual collectors to competitive players, Corvallis customers trust Poki Cards for transparent pricing, accurate card conditions, and responsive customer care at every step.",
+      "processSection": "Our process is simple: browse our online catalog, place your order, and receive carefully packaged cards shipped quickly to your Corvallis address. Every card is inspected and verified before it ships."
+    },
+    "features": [
+      {
+        "title": "Verified Card Standards",
+        "description": "Every card sold to Corvallis customers is inspected for authenticity and condition, so you always know exactly what you're getting."
+      },
+      {
+        "title": "Seamless Ecommerce Experience",
+        "description": "Browse, order, and track your Pokemon cards online with a smooth checkout and fast shipping throughout Corvallis and Oregon."
+      },
+      {
+        "title": "Curated Inventory",
+        "description": "From sealed booster boxes to rare singles and graded cards, our selection is curated for collectors and players of every level."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Questions about an order or card? Our team provides responsive, knowledgeable support to every Corvallis customer."
+      }
+    ],
+    "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F25095d461eddf049.jpg"
+  },
+  "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F25095d461eddf049.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon card sales/ecommerce corvallis — Pokemon card sales/ecommerce corvallis — Pokemon card sales/ecommerce corvallis",
+    "firstH2": "Why Choose Our Pokemon card sales/ecommerce corvallis Solutions",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-corvallis",
+        "name": "Pokemon card sales/ecommerce corvallis — Pokemon card sales/ecommerce corvallis — Pokemon card sales/ecommerce corvallis",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Looking for expert pokemon card sales/ecommerce corvallis? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+        "serviceType": "pokemon card sales/ecommerce corvallis"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards to Corvallis, Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships all orders to Corvallis with careful packaging and tracking so your cards arrive in the condition promised.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What kinds of Pokemon cards can I buy through your ecommerce store?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We offer sealed products, individual singles, graded cards, and collectible sets suitable for players and collectors in Corvallis.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do you verify card authenticity and condition?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every card is inspected by our team before listing and again before shipping, following verified standards for grading and authenticity.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I contact Poki Cards before placing an order?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Visit our contact page and our team will help you find the right cards or answer any questions about your Corvallis order.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Looking for expert pokemon card sales/ecommerce corvallis? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today."
+      }
+    ],
+    "metaTitle": "Pokemon card sales/ecommerce corvallis | Poki Cards",
+    "keywordDensity": 3.08,
+    "primaryKeyword": "pokemon card sales/ecommerce corvallis",
+    "metaDescription": "Looking for expert pokemon card sales/ecommerce corvallis? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-27T19:45:49.180Z"
+}

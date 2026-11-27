@@ -1,0 +1,52 @@
+{
+  "pokemon-card-sales-ecommerce-oregon": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "pokemon-card-sales-ecommerce-eugene": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "pokemon-card-sales-ecommerce-salem": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "pokemon-card-sales-ecommerce-portland": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "pokemon-card-sales-ecommerce-hillsboro": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "pokemon-card-sales-ecommerce-bend": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "pokemon-card-sales-ecommerce-beaverton": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "pokemon-card-sales-ecommerce-medford": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "pokemon-card-sales-ecommerce-springfield": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "pokemon-card-sales-ecommerce-corvallis": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  }
+}

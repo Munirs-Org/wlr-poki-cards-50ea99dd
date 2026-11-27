@@ -1,0 +1,138 @@
+{
+  "id": "8bd94a45-f959-4d73-a037-97bbebb4a513",
+  "title": "Pokemon card sales/ecommerce hillsboro — Pokemon card sales/ecommerce hillsboro — Pokemon card sales/ecommerce hillsboro",
+  "slug": "pokemon-card-sales-ecommerce-hillsboro",
+  "primaryKeyword": "pokemon card sales/ecommerce hillsboro",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Collection in Hillsboro Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to buy? Browse our verified inventory or contact Poki Cards for expert help with your next Pokemon card purchase in Hillsboro."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Hillsboro customers can choose local pickup for eligible orders, or we can ship securely anywhere in Oregon and beyond.",
+        "question": "Do you offer local pickup for Pokemon card orders in Hillsboro?"
+      },
+      {
+        "answer": "Absolutely. Every card, pack, and box sold through Poki Cards is verified for authenticity and accurately described for condition.",
+        "question": "Are your Pokemon cards authentic and verified?"
+      },
+      {
+        "answer": "We sell sealed booster products, elite trainer boxes, single cards, and graded slabs covering a wide range of Pokemon TCG sets.",
+        "question": "What products can I buy through your Hillsboro ecommerce store?"
+      },
+      {
+        "answer": "Most in-stock orders are processed within one to two business days, with tracking provided on every shipment.",
+        "question": "How fast do orders ship to Hillsboro, Oregon?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon card sales/ecommerce hillsboro",
+      "subheadline": "Poki Cards brings trusted Pokemon card sales and ecommerce to Hillsboro, Oregon. Shop verified cards online or in person with confidence."
+    },
+    "slots": {
+      "intro": "Looking for reliable pokemon card sales/ecommerce hillsboro collectors trust? Poki Cards serves Hillsboro with a curated inventory of sealed products, singles, and graded cards backed by verified authenticity standards.",
+      "trustDetail": "Poki Cards is committed to transparent pricing, accurate card grading descriptions, and responsive customer support for every Hillsboro order.",
+      "localOverview": "Hillsboro collectors deserve a local partner who understands the Pokemon TCG market. From Washington County collectors to competitive players, Poki Cards delivers fast ecommerce fulfillment and expert guidance across Oregon.",
+      "processDetail": "Browse our online store, place your order, and enjoy quick processing with secure packaging. Hillsboro customers can also arrange local pickup or consultation for high-value purchases.",
+      "serviceDetail": "Our pokemon card sales/ecommerce hillsboro service covers everything from booster packs and elite trainer boxes to rare singles and graded slabs. Every listing is verified for condition and authenticity before it ships."
+    },
+    "features": [
+      {
+        "title": "Verified Inventory",
+        "description": "Every card and sealed product in our Hillsboro ecommerce catalog is inspected for authenticity and condition before listing."
+      },
+      {
+        "title": "Fast Ecommerce Fulfillment",
+        "description": "Orders ship quickly with secure, protective packaging so your Pokemon cards arrive in mint condition."
+      },
+      {
+        "title": "Local Hillsboro Expertise",
+        "description": "We understand the Oregon TCG community and stock products Hillsboro collectors and players actually want."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Questions about a card, order, or trade-in? Our team provides responsive, knowledgeable support."
+      }
+    ],
+    "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F5ee760f6b90e2cf9.jpg"
+  },
+  "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2F5ee760f6b90e2cf9.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon card sales/ecommerce hillsboro — Pokemon card sales/ecommerce hillsboro — Pokemon card sales/ecommerce hillsboro",
+    "firstH2": "Why Choose Our Pokemon card sales/ecommerce hillsboro Solutions",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-hillsboro",
+        "name": "Pokemon card sales/ecommerce hillsboro — Pokemon card sales/ecommerce hillsboro — Pokemon card sales/ecommerce hillsboro",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Looking for expert pokemon card sales/ecommerce hillsboro? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+        "serviceType": "pokemon card sales/ecommerce hillsboro"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you offer local pickup for Pokemon card orders in Hillsboro?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Hillsboro customers can choose local pickup for eligible orders, or we can ship securely anywhere in Oregon and beyond.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are your Pokemon cards authentic and verified?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Every card, pack, and box sold through Poki Cards is verified for authenticity and accurately described for condition.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What products can I buy through your Hillsboro ecommerce store?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We sell sealed booster products, elite trainer boxes, single cards, and graded slabs covering a wide range of Pokemon TCG sets.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How fast do orders ship to Hillsboro, Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most in-stock orders are processed within one to two business days, with tracking provided on every shipment.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Looking for expert pokemon card sales/ecommerce hillsboro? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today."
+      }
+    ],
+    "metaTitle": "Pokemon card sales/ecommerce hillsboro | Poki Cards",
+    "keywordDensity": 3.12,
+    "primaryKeyword": "pokemon card sales/ecommerce hillsboro",
+    "metaDescription": "Looking for expert pokemon card sales/ecommerce hillsboro? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-27T19:45:27.385Z"
+}

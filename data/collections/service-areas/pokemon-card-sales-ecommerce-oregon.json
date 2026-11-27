@@ -1,0 +1,137 @@
+{
+  "id": "40e1ed20-bb64-4d11-a692-596541e2c32f",
+  "title": "Pokemon card sales/ecommerce oregon — Pokemon card sales/ecommerce oregon — Pokemon card sales/ecommerce oregon",
+  "slug": "pokemon-card-sales-ecommerce-oregon",
+  "primaryKeyword": "pokemon card sales/ecommerce oregon",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Start Your Pokemon Card Collection?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Reach out to Poki Cards today for pokemon card sales/ecommerce oregon you can trust. Our Oregon team is standing by to help."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships statewide across Oregon with tracked, protective packaging on every ecommerce order.",
+        "question": "Do you ship pokemon card orders across Oregon?"
+      },
+      {
+        "answer": "Absolutely. Every card is verified for authenticity and condition by our team before it is listed or shipped.",
+        "question": "Are your cards authentic and graded accurately?"
+      },
+      {
+        "answer": "Yes. Contact us through our contact page to discuss selling or trading your collection with our Oregon team.",
+        "question": "Can I sell or trade cards with Poki Cards in Oregon?"
+      },
+      {
+        "answer": "Most orders are processed within one business day and delivered quickly to addresses throughout Oregon.",
+        "question": "How fast do orders ship within Oregon?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Pokemon card sales/ecommerce oregon",
+      "subheadline": "Poki Cards delivers trusted pokemon card sales/ecommerce oregon with verified inventory and fast shipping statewide. Shop with confidence from Oregon's dedicated card experts."
+    },
+    "slots": {
+      "why": "Our Oregon customers count on transparent pricing, accurate card conditions, and hassle-free returns — the standards that make pokemon card sales/ecommerce oregon simple and trustworthy.",
+      "intro": "Poki Cards is Oregon's home for pokemon card sales/ecommerce oregon, offering sealed products, singles, and collectibles backed by verified grading standards and dedicated client care.",
+      "local": "From Portland to Eugene and every community in between, Poki Cards serves collectors across Oregon with reliable ecommerce fulfillment and responsive support.",
+      "process": "Browse our online catalog, place your order, and enjoy secure checkout with fast delivery anywhere in Oregon. Every card is inspected and authenticated before it ships."
+    },
+    "features": [
+      {
+        "title": "Verified Inventory",
+        "description": "Every card and sealed product is inspected for authenticity and condition before listing, so Oregon buyers shop with total confidence."
+      },
+      {
+        "title": "Statewide Ecommerce Fulfillment",
+        "description": "Fast, secure shipping to every corner of Oregon with tracking on every order and careful protective packaging."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Our team answers questions about sets, grading, and orders quickly, giving Oregon collectors personalized support."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "Fair, market-based pricing on singles and sealed products with no hidden fees at checkout."
+      }
+    ],
+    "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2Fb6e71d0ec924e5c7.jpg"
+  },
+  "featuredImageUrl": "/api/sites/50ea99dd-bfb1-4ca2-ab2b-54399ab18c67/cpt?action=media&key=assets%2Fcpt%2F50ea99dd-bfb1-4ca2-ab2b-54399ab18c67%2Fb6e71d0ec924e5c7.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon card sales/ecommerce oregon — Pokemon card sales/ecommerce oregon — Pokemon card sales/ecommerce oregon",
+    "firstH2": "Why Choose Our Pokemon card sales/ecommerce oregon Solutions",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-oregon",
+        "name": "Pokemon card sales/ecommerce oregon — Pokemon card sales/ecommerce oregon — Pokemon card sales/ecommerce oregon",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Looking for expert pokemon card sales/ecommerce oregon? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+        "serviceType": "pokemon card sales/ecommerce oregon"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship pokemon card orders across Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships statewide across Oregon with tracked, protective packaging on every ecommerce order.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are your cards authentic and graded accurately?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Every card is verified for authenticity and condition by our team before it is listed or shipped.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I sell or trade cards with Poki Cards in Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Contact us through our contact page to discuss selling or trading your collection with our Oregon team.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How fast do orders ship within Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most orders are processed within one business day and delivered quickly to addresses throughout Oregon.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Looking for expert pokemon card sales/ecommerce oregon? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today."
+      }
+    ],
+    "metaTitle": "Pokemon card sales/ecommerce oregon | Poki Cards",
+    "keywordDensity": 5.95,
+    "primaryKeyword": "pokemon card sales/ecommerce oregon",
+    "metaDescription": "Looking for expert pokemon card sales/ecommerce oregon? Discover reliable craftsmanship, transparent pricing, and fast response times. Get your free estimate today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-27T19:45:24.784Z"
+}
