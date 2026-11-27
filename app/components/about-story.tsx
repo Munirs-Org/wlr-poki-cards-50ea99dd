@@ -43,12 +43,12 @@ export default function AboutStory() {
                   lineHeight: 1.6,
                 }}
               >
-                Poki Cards began as a small hobby shop built on a lifelong love
-                of collecting — trading cards at the playground, hunting rare
-                pulls at local shops, and trading with friends across Oregon.
-                Over the years that passion grew into a trusted destination for
-                collectors nationwide, with an inventory that spans nearly every
-                set, in every type of graded quality.
+                Our founders&rsquo; lifelong passion for collecting started
+                with trading cards on the playground and grew into a lifelong
+                pursuit — hunting rare pulls at local shops and trading with
+                friends across Oregon. Over the years that passion became a
+                trusted destination for collectors nationwide, becoming a
+                trusted source for fans, collectors and duelists everywhere.
               </p>
               <p
                 className="text-base leading-relaxed"
@@ -58,13 +58,12 @@ export default function AboutStory() {
                   lineHeight: 1.6,
                 }}
               >
-                That deep market knowledge is what sets us apart. Our
-                verification analysts carefully assess every card — from
-                holographic rarities to sealed booster packs — so collectors,
-                fans, and duelists always know exactly what they are getting.
-                Prices are listed transparently, and every sale is confirmed
-                through a quote on availability and current pricing before it
-                ships.
+                We bring deep market knowledge to the joy of the catch. Our
+                team of collector experts and verification analysts carefully
+                assess every card — from holographic rarities to sealed booster
+                packs — so you always know exactly what you are getting. Prices
+                are listed transparently, and every sale is confirmed through a
+                quote on availability and current pricing before it ships.
               </p>
             </div>
           </div>

@@ -1,9 +1,9 @@
 import {
   Search,
   ShieldCheck,
-  Layers,
+  Eye,
   Heart,
-  Truck,
+  MessageCircle,
   Handshake,
 } from "lucide-react";
 import {
@@ -29,9 +29,9 @@ const principles = [
   },
   {
     num: "3.",
-    title: "DIVERSITY",
-    copy: "Sourcing a massive variety across sets and types.",
-    Icon: Layers,
+    title: "TRANSPARENCY",
+    copy: "Sourcing a massive variety across sets and types, with clear pricing.",
+    Icon: Eye,
     Img: GeneratedImage_a53_about__content_3_1,
   },
   {
@@ -42,9 +42,9 @@ const principles = [
   },
   {
     num: "5.",
-    title: "NATIONWIDE ACCESS",
-    copy: "Seamless shipping and reach to all US regions.",
-    Icon: Truck,
+    title: "KNOWLEDGEABLE SUPPORT",
+    copy: "Expert guidance on sets, grading quality and nationwide shipping.",
+    Icon: MessageCircle,
   },
   {
     num: "6.",
@@ -56,7 +56,7 @@ const principles = [
 
 export default function AboutPrinciples() {
   return (
-    <section className="w-full bg-white py-16 md:py-20">
+    <section className="w-full py-16 md:py-20" style={{ backgroundColor: "#fff7ea" }}>
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-4 md:grid-cols-[220px_1fr] md:px-6">
         {/* Left tall illustration of a graded slab card */}
         <div className="order-2 md:order-1">
@@ -86,9 +86,7 @@ export default function AboutPrinciples() {
                       <Img className="h-full w-full object-cover" />
                     </div>
                   ) : (
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#ffefd2]">
-                      <Icon className="h-5 w-5 text-[#e7434f]" strokeWidth={1.8} />
-                    </div>
+                    <Icon className="h-8 w-8 shrink-0 text-[#e7434f]" strokeWidth={1.8} />
                   )}
                 </div>
                 <h3 className="mt-4 font-[family-name:var(--font-display)] text-base font-bold uppercase tracking-wide text-[#2b1d14]">
