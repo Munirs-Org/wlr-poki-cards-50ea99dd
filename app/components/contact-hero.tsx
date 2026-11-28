@@ -3,12 +3,6 @@
 import { GeneratedImage_a53_contact__hero_1 } from "../../components/generated-assets";
 
 export default function ContactHero() {
-  const openQuote = () => {
-    if (typeof window !== "undefined") {
-      window.location.assign("/contact");
-    }
-  };
-
   return (
     <section
       id="contact-hero"
@@ -35,17 +29,6 @@ export default function ContactHero() {
           >
             Have questions? We&apos;re here to help.
           </p>
-          <button
-            type="button"
-            onClick={openQuote}
-            className="mt-6 rounded-full bg-[#2b1d14] px-7 py-3 text-[15px] font-medium text-[#fff7ea] transition-colors hover:bg-[#e7434f]"
-            style={{
-              fontFamily: "var(--font-body, 'DM Sans', sans-serif)",
-              borderRadius: "9999px",
-            }}
-          >
-            Have questions? We&apos;re here to help.
-          </button>
         </div>
 
         {/* Full-width rounded photograph of the card collection table */}

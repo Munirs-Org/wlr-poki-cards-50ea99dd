@@ -1,96 +1,75 @@
+"use client";
+
+import { useState } from "react";
 import type { Metadata } from "next";
 import ContactFaqCta from "../components/contact-faq-cta";
 import ContactForm from "../components/contact-form";
 import ContactHero from "../components/contact-hero";
 
-export const metadata: Metadata = {
-  title: "Poki Cards: Contact Poki Cards (Certified Experts)",
-  description:
-    "Discover contact poki cards with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Visit our pages online today.",
-  keywords: "contact poki cards",
-};
-
-const serviceCities = [
-  "Portland",
-  "Salem",
-  "Eugene",
-  "Bend",
-  "Corvallis",
-  "Medford",
+const mapLocations = [
+  { label: "Oregon", q: "Oregon, USA" },
+  { label: "Portland", q: "Portland, Oregon, USA" },
+  { label: "Eugene", q: "Eugene, Oregon, USA" },
+  { label: "Salem", q: "Salem, Oregon, USA" },
+  { label: "Hillsboro", q: "Hillsboro, Oregon, USA" },
+  { label: "Bend", q: "Bend, Oregon, USA" },
+  { label: "Beaverton", q: "Beaverton, Oregon, USA" },
+  { label: "Medford", q: "Medford, Oregon, USA" },
+  { label: "Springfield", q: "Springfield, Oregon, USA" },
+  { label: "Corvallis", q: "Corvallis, Oregon, USA" },
 ];
 
 export default function ContactPage() {
+  const [active, setActive] = useState(0);
+
   return (
     <>
       <ContactHero />
       <ContactForm />
+
+      {/* Serving all of Oregon — full-viewport-width, edge-to-edge live map */}
       <section
         aria-labelledby="contact-map-heading"
-        className="bg-background py-16"
+        className="relative z-0 isolate w-full"
+        id="serving-oregon"
       >
-        <div className="mx-auto max-w-6xl px-4">
-          <h2
-            id="contact-map-heading"
-            className="text-2xl font-semibold text-foreground"
-          >
-            Serving duelists across Oregon
-          </h2>
-          <p className="mt-2 text-muted-foreground">
-            Our experts cover communities statewide. Find your city below or
-            reach out directly at 1234 123 1234.
-          </p>
-          <div
-            role="img"
-            aria-label="Static map of Oregon highlighting service areas"
-            className="mt-8 flex items-center justify-center rounded-lg border border-border bg-surface-alt p-8 text-primary"
-          >
-            <svg
-              viewBox="0 0 200 140"
-              className="h-auto w-full max-w-md"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path
-                d="M8 22 L44 18 L74 24 L108 20 L142 28 L178 24 L192 40 L188 74 L176 104 L150 126 L118 122 L86 128 L54 120 L26 108 L12 78 L10 48 Z"
-                fill="currentColor"
-                fillOpacity="0.12"
-                stroke="currentColor"
-                strokeWidth="3"
-                strokeLinejoin="round"
-              />
-              {[
-                { x: 40, y: 52, label: "Portland" },
-                { x: 62, y: 72, label: "Salem" },
-                { x: 84, y: 88, label: "Eugene" },
-                { x: 132, y: 62, label: "Bend" },
-                { x: 70, y: 40, label: "Corvallis" },
-                { x: 148, y: 104, label: "Medford" },
-              ].map((c) => (
-                <g key={c.label}>
-                  <circle cx={c.x} cy={c.y} r="5" fill="currentColor" />
-                  <text
-                    x={c.x + 8}
-                    y={c.y + 4}
-                    fontSize="9"
-                    fill="currentColor"
-                  >
-                    {c.label}
-                  </text>
-                </g>
-              ))}
-            </svg>
-          </div>
-          <ul className="mt-8 flex flex-wrap gap-3">
-            {serviceCities.map((city) => (
-              <li key={city}>
-                <span className="inline-flex items-center rounded-full border border-border bg-muted px-4 py-2 text-sm text-foreground">
-                  {city}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </div>
+        <h2
+          id="contact-map-heading"
+          className="sr-only"
+        >
+          Serving all of Oregon
+        </h2>
+        <iframe
+          title="Map of Poki Cards service areas across Oregon"
+          src={`https://www.google.com/maps?q=${encodeURIComponent(
+            mapLocations[active].q
+          )}&output=embed`}
+          className="block h-[420px] w-full sm:h-[520px]"
+          style={{ border: 0 }}
+          allowFullScreen
+          referrerPolicy="no-referrer-when-downgrade"
+        />
+        {/* Floating location selector pills pinned at the map edge */}
+        <ul className="pointer-events-none absolute inset-x-0 bottom-4 z-10 flex flex-wrap justify-center gap-2 px-4">
+          {mapLocations.map((loc, i) => (
+            <li key={loc.label} className="pointer-events-auto">
+              <button
+                type="button"
+                onClick={() => setActive(i)}
+                aria-pressed={active === i}
+                className={`inline-flex items-center rounded-full px-4 py-2 text-sm font-semibold shadow-md transition-colors ${
+                  active === i
+                    ? "bg-[#e7434f] text-white"
+                    : "bg-white text-[#2b1d14] hover:bg-[#ffefd2]"
+                }`}
+              >
+                {loc.label}
+              </button>
+            </li>
+          ))}
+        </ul>
       </section>
+
       <ContactFaqCta />
     </>
   );
