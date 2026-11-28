@@ -1,0 +1,142 @@
+{
+  "id": "2bcc19f8-0756-435b-9e62-6f66ac7ceb31",
+  "title": "Pokemon Card Sales/Ecommerce Salem — Pokemon Card Sales/Ecommerce in Salem\nPrimary",
+  "slug": "pokemon-card-sales-ecommerce-salem",
+  "primaryKeyword": "pokemon card sales/ecommerce salem",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Collection in Salem Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to shop trusted pokemon card sales/ecommerce salem? Contact Poki Cards now for expert help, verified products, and fast delivery anywhere in Salem, Oregon."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships all pokemon card sales/ecommerce salem orders directly to Salem addresses with tracked, protective packaging, typically within a few business days.",
+        "question": "Do you ship Pokemon cards to Salem, Oregon?"
+      },
+      {
+        "answer": "Absolutely. Every card and sealed product in our inventory is verified for authenticity and accurately described before it is listed or shipped.",
+        "question": "Are your Pokemon cards authentic?"
+      },
+      {
+        "answer": "Yes. Our ecommerce store carries booster boxes, elite trainer boxes, packs, singles, and graded cards for collectors and players in Salem.",
+        "question": "Can I order sealed products like booster boxes?"
+      },
+      {
+        "answer": "Visit our contact page or reach out through the site, and our team will help you with bulk pricing, set completion, and special requests.",
+        "question": "How do I contact Poki Cards about a large order?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon Card Sales/Ecommerce Salem — Pokemon Card Sales/Ecommerce in Salem\nPrimary",
+      "subheadline": "Poki Cards brings trusted pokemon card sales/ecommerce salem to collectors and players across Salem, Oregon. Shop verified cards with fast shipping and dedicated local support."
+    },
+    "slots": {
+      "local_overview": "Salem collectors deserve a source they can trust. Our pokemon card sales/ecommerce salem operation combines rigorous product verification with an easy online ordering experience, serving hobbyists throughout Salem and the greater Willamette Valley.",
+      "process_step_1": "Browse our curated catalog of Pokemon TCG products online, from booster packs and elite trainer boxes to rare singles and sealed vintage items.",
+      "process_step_2": "Place your order through our secure ecommerce platform with clear pricing, real-time stock, and multiple payment options.",
+      "process_step_3": "Receive fast, protected shipping to your Salem address, or reach out to our team for personalized recommendations and bulk inquiries.",
+      "intro_paragraph": "Welcome to Poki Cards, your destination for pokemon card sales/ecommerce salem. Whether you're hunting sealed booster boxes, graded singles, or complete sets, our Salem, Oregon team delivers authentic Pokemon TCG products with transparent pricing and dependable service.",
+      "trust_paragraph": "Every product in our pokemon card sales/ecommerce salem inventory is inspected for authenticity and condition before it ships. Poki Cards stands behind each order with honest grading descriptions, secure packaging, and responsive customer care rooted in Oregon.",
+      "closing_paragraph": "From casual collectors to competitive players, Poki Cards makes pokemon card sales/ecommerce salem simple, safe, and rewarding. Explore our full selection and see why Salem trusts Poki Cards.",
+      "trust_section_title": "Verified Standards You Can Count On",
+      "process_section_title": "How Pokemon Card Sales/Ecommerce Salem Works"
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Inventory",
+        "description": "Every card and sealed product is checked for authenticity and condition, so Salem buyers can order with total confidence."
+      },
+      {
+        "title": "Seamless Ecommerce Experience",
+        "description": "Browse, order, and track your Pokemon TCG purchases through a secure online store built for speed and clarity."
+      },
+      {
+        "title": "Fast Shipping Across Salem",
+        "description": "Orders ship quickly to Salem, Oregon addresses with protective packaging that keeps every card mint."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Our Oregon-based team answers questions, helps with set completion, and supports bulk and collector inquiries."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/802b75bf8c2c0e40.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/802b75bf8c2c0e40.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon Card Sales/Ecommerce Salem — Pokemon Card Sales/Ecommerce in Salem\nPrimary",
+    "firstH2": "Why Choose Poki Cards for Pokemon Card Sales/Ecommerce Salem",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-salem",
+        "name": "Pokemon Card Sales/Ecommerce Salem — Pokemon Card Sales/Ecommerce in Salem\nPrimary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Discover pokemon card sales/ecommerce salem with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Contact us now.",
+        "serviceType": "pokemon card sales/ecommerce salem"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards to Salem, Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships all pokemon card sales/ecommerce salem orders directly to Salem addresses with tracked, protective packaging, typically within a few business days.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are your Pokemon cards authentic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Every card and sealed product in our inventory is verified for authenticity and accurately described before it is listed or shipped.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I order sealed products like booster boxes?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our ecommerce store carries booster boxes, elite trainer boxes, packs, singles, and graded cards for collectors and players in Salem.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I contact Poki Cards about a large order?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Visit our contact page or reach out through the site, and our team will help you with bulk pricing, set completion, and special requests.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Discover pokemon card sales/ecommerce salem with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Contact us now."
+      }
+    ],
+    "metaTitle": "Pokemon Card Sales/Ecommerce Salem | Poki Cards HQ |...",
+    "keywordDensity": 7.41,
+    "primaryKeyword": "pokemon card sales/ecommerce salem",
+    "metaDescription": "Discover pokemon card sales/ecommerce salem with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Contact us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-28T03:21:42.845Z"
+}

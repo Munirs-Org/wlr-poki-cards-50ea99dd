@@ -1,0 +1,137 @@
+{
+  "id": "d4b88911-bbc9-4510-91e5-21ba02010713",
+  "title": "Pokemon Card Sales/Ecommerce Eugene — Pokemon Card Sales/Ecommerce in Eugene\nPrimary",
+  "slug": "pokemon-card-sales-ecommerce-eugene",
+  "primaryKeyword": "pokemon card sales/ecommerce eugene",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Order in Eugene Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Ready to buy or sell? Contact Poki Cards for pokemon card sales/ecommerce eugene and get expert help from a team that puts collectors first."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships all ecommerce orders to Eugene and statewide across Oregon, with protective packaging and tracking on every shipment.",
+        "question": "Do you ship Pokemon cards within Eugene and across Oregon?"
+      },
+      {
+        "answer": "Every card sold through our pokemon card sales/ecommerce eugene storefront is verified for authenticity and accurately graded for condition before listing.",
+        "question": "How do I know the cards I buy are authentic?"
+      },
+      {
+        "answer": "Absolutely. Submit your list through our contact page and our team will provide a fair, market-based buylist offer for your collection.",
+        "question": "Can I sell my Pokemon card collection to Poki Cards in Eugene?"
+      },
+      {
+        "answer": "We carry singles from modern and vintage sets, sealed booster boxes and packs, elite trainer boxes, and graded cards for Eugene collectors of every level.",
+        "question": "What products are available through your ecommerce store?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Pokemon Card Sales/Ecommerce Eugene — Pokemon Card Sales/Ecommerce in Eugene\nPrimary",
+      "subheadline": "Poki Cards brings trusted pokemon card sales/ecommerce eugene to collectors and players across Oregon. Shop verified cards with fast shipping and dedicated local support."
+    },
+    "slots": {
+      "intro": "Poki Cards is your Eugene destination for pokemon card sales/ecommerce eugene, offering sealed products, singles, and graded cards backed by verified authenticity standards.",
+      "localSection": "Serving collectors throughout Eugene and the greater Lane County area, our ecommerce platform makes buying and selling Pokemon cards simple, secure, and transparent.",
+      "trustSection": "Our Eugene customers rely on Poki Cards for accurate condition descriptions, fair pricing, and a satisfaction-first approach to every transaction.",
+      "processSection": "From browsing our online catalog to checkout and delivery, every pokemon card sales/ecommerce eugene order is handled with careful packaging, condition grading, and responsive client care."
+    },
+    "features": [
+      {
+        "title": "Verified Card Standards",
+        "description": "Every card in our Eugene inventory is inspected for authenticity and condition before it ever reaches our ecommerce storefront."
+      },
+      {
+        "title": "Fast Oregon Shipping",
+        "description": "Orders placed through our pokemon card sales/ecommerce eugene platform ship quickly with protective packaging to keep your cards mint."
+      },
+      {
+        "title": "Competitive Buylist Pricing",
+        "description": "Selling your collection in Eugene? Get transparent, market-based offers for singles, sealed product, and graded cards."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Our team answers questions about sets, values, and order status so Eugene collectors always feel confident buying with us."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/a321603dbc34d1a0.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/a321603dbc34d1a0.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon Card Sales/Ecommerce Eugene — Pokemon Card Sales/Ecommerce in Eugene\nPrimary",
+    "firstH2": "Why Choose Poki Cards for Pokemon Card Sales/Ecommerce Eugene",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-eugene",
+        "name": "Pokemon Card Sales/Ecommerce Eugene — Pokemon Card Sales/Ecommerce in Eugene\nPrimary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Discover pokemon card sales/ecommerce eugene with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+        "serviceType": "pokemon card sales/ecommerce eugene"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards within Eugene and across Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships all ecommerce orders to Eugene and statewide across Oregon, with protective packaging and tracking on every shipment.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I know the cards I buy are authentic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every card sold through our pokemon card sales/ecommerce eugene storefront is verified for authenticity and accurately graded for condition before listing.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I sell my Pokemon card collection to Poki Cards in Eugene?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Submit your list through our contact page and our team will provide a fair, market-based buylist offer for your collection.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What products are available through your ecommerce store?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We carry singles from modern and vintage sets, sealed booster boxes and packs, elite trainer boxes, and graded cards for Eugene collectors of every level.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Discover pokemon card sales/ecommerce eugene with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now."
+      }
+    ],
+    "metaTitle": "Pokemon Card Sales/Ecommerce Eugene: Poki Cards HQ |...",
+    "keywordDensity": 7.39,
+    "primaryKeyword": "pokemon card sales/ecommerce eugene",
+    "metaDescription": "Discover pokemon card sales/ecommerce eugene with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-28T03:21:48.288Z"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "2c2c0584-3275-47c4-a97d-9551a37c8f50",
+  "title": "Pokemon Card Sales/Ecommerce Medford — Pokemon Card Sales/Ecommerce in Medford\nPrimary",
+  "slug": "pokemon-card-sales-ecommerce-medford",
+  "primaryKeyword": "pokemon card sales/ecommerce medford",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Collection Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to buy Pokemon cards in Medford? Browse our verified catalog or reach out to our team for personalized recommendations and trade-in quotes."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships all ecommerce orders — singles, sealed products, and graded cards — directly to Medford with protective packaging and tracking on every shipment.",
+        "question": "Do you ship Pokemon cards to Medford, Oregon?"
+      },
+      {
+        "answer": "Absolutely. Every card is verified for authenticity and inspected for condition before listing or shipping, so Medford buyers can purchase with total confidence.",
+        "question": "Are the cards you sell authentic?"
+      },
+      {
+        "answer": "Yes. We evaluate trade-ins and purchases for Medford collectors. Contact us through our contact page with your card list and we'll provide a fair quote.",
+        "question": "Can I sell or trade my Pokemon cards in Medford?"
+      },
+      {
+        "answer": "Our catalog includes booster boxes, elite trainer boxes, graded singles, complete set builders, and specialty Japanese releases — all available to Medford customers online.",
+        "question": "What Pokemon products are available through your Medford ecommerce store?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon Card Sales/Ecommerce Medford — Pokemon Card Sales/Ecommerce in Medford\nPrimary",
+      "subheadline": "Authentic Pokemon cards, graded singles, and sealed products delivered fast to Medford collectors. Shop online with confidence from Southern Oregon's trusted TCG source."
+    },
+    "slots": {
+      "scopeBody": "We serve Medford buyers with singles, sealed booster boxes, elite trainer boxes, graded cards, trade-in evaluations, and deck-building support — all backed by verified condition standards and secure ecommerce checkout.",
+      "processBody": "Browse our ecommerce catalog, add cards to your cart, and check out securely. Orders ship quickly to Medford addresses with protective packaging, and our team is available for questions about condition, pricing, or authenticity.",
+      "scopeHeading": "Our Pokemon Card Sales/Ecommerce Scope in Medford",
+      "sectionIntro": "Our Medford customers count on Poki Cards for accurate grading, honest pricing, and fast shipping. Every card listed on our ecommerce platform is inspected for authenticity and condition, so you always know exactly what you're getting.",
+      "introParagraph": "Poki Cards brings trusted pokemon card sales/ecommerce medford to collectors and players across Southern Oregon. From rare singles and booster boxes to graded slabs and complete set builds, our online storefront delivers verified, authentic Pokemon products straight to Medford homes.",
+      "processHeading": "How Buying Pokemon Cards Online Works",
+      "localSectionBody": "Whether you're a Medford collector hunting a graded Charizard, a player building a competitive deck, or a parent shopping sealed products for a new trainer, Poki Cards supports the local TCG community with dependable online sales and dedicated customer care throughout the Rogue Valley.",
+      "localSectionHeading": "Pokemon Card Sales/Ecommerce Serving Medford, Oregon"
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Cards",
+        "description": "Every card sold to Medford customers is inspected for authenticity and graded for accurate condition before it ships."
+      },
+      {
+        "title": "Fast Local Shipping",
+        "description": "Secure, protective packaging with quick delivery to Medford, OR homes and PO boxes throughout the Rogue Valley."
+      },
+      {
+        "title": "Wide Product Selection",
+        "description": "Singles, booster boxes, ETBs, graded slabs, and hard-to-find Japanese imports stocked for every type of collector."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Real humans answer questions about card conditions, pricing, and trade-ins — before and after your purchase."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/bbf8ea4d477c41a0.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/bbf8ea4d477c41a0.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon Card Sales/Ecommerce Medford — Pokemon Card Sales/Ecommerce in Medford\nPrimary",
+    "firstH2": "Why Choose Poki Cards for Pokemon Card Sales/Ecommerce Medford",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-medford",
+        "name": "Pokemon Card Sales/Ecommerce Medford — Pokemon Card Sales/Ecommerce in Medford\nPrimary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Discover pokemon card sales/ecommerce medford with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+        "serviceType": "pokemon card sales/ecommerce medford"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards to Medford, Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships all ecommerce orders — singles, sealed products, and graded cards — directly to Medford with protective packaging and tracking on every shipment.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are the cards you sell authentic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Every card is verified for authenticity and inspected for condition before listing or shipping, so Medford buyers can purchase with total confidence.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I sell or trade my Pokemon cards in Medford?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We evaluate trade-ins and purchases for Medford collectors. Contact us through our contact page with your card list and we'll provide a fair quote.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What Pokemon products are available through your Medford ecommerce store?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our catalog includes booster boxes, elite trainer boxes, graded singles, complete set builders, and specialty Japanese releases — all available to Medford customers online.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Discover pokemon card sales/ecommerce medford with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now."
+      }
+    ],
+    "metaTitle": "Pokemon Card Sales/Ecommerce Medford by Poki Cards |...",
+    "keywordDensity": 1.65,
+    "primaryKeyword": "pokemon card sales/ecommerce medford",
+    "metaDescription": "Discover pokemon card sales/ecommerce medford with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-28T03:22:17.638Z"
+}
