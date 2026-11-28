@@ -1,0 +1,138 @@
+{
+  "id": "2c2c0584-3275-47c4-a97d-9551a37c8f50",
+  "title": "Pokemon Card Sales/Ecommerce Medford — Pokemon Card Sales/Ecommerce in Medford\nPrimary",
+  "slug": "pokemon-card-sales-ecommerce-medford",
+  "primaryKeyword": "pokemon card sales/ecommerce medford",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Collection in Medford Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to buy, sell, or trade Pokemon cards in Medford? Contact Poki Cards now for expert guidance, verified inventory, and dedicated client care."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships quickly and securely to Medford and all of Oregon, with tracked packaging that protects your cards in transit. Local pickup options may also be available — contact us for details.",
+        "question": "Do you ship Pokemon cards to customers in Medford, Oregon?"
+      },
+      {
+        "answer": "Absolutely. Every card in our ecommerce inventory is verified for authenticity and inspected for condition before listing, so Medford buyers can order with complete confidence.",
+        "question": "Are the Pokemon cards you sell authentic?"
+      },
+      {
+        "answer": "Yes. We buy and trade Pokemon cards from Medford collectors. Reach out through our contact page with details about your collection and we'll provide a fair, market-based offer.",
+        "question": "Can I sell or trade my Pokemon cards with Poki Cards in Medford?"
+      },
+      {
+        "answer": "Our ecommerce catalog includes sealed booster boxes and packs, individual singles, graded slabs, and specialty releases — with new inventory added regularly for Medford collectors.",
+        "question": "What kinds of Pokemon products do you offer online?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon Card Sales/Ecommerce Medford — Pokemon Card Sales/Ecommerce in Medford\nPrimary",
+      "subheadline": "Poki Cards brings trusted Pokemon card sales and ecommerce to Medford, Oregon. Shop authentic sealed product, singles, and graded cards with fast shipping and local expertise."
+    },
+    "slots": {
+      "intro": "Welcome to Poki Cards, Medford's trusted destination for Pokemon card sales and ecommerce. Whether you're hunting sealed booster boxes, chasing graded singles, or building your collection online, our Oregon-based team delivers verified authenticity, fair pricing, and dedicated client care every step of the way.",
+      "process": "Getting started is simple. Browse our online catalog, place your order through our secure ecommerce checkout, and receive tracked shipping straight to your Medford door. Prefer to talk through your collection goals first? Our team is one call away.",
+      "quality": "Every card we sell is inspected for authenticity and condition. From raw singles to PSA-graded slabs, Poki Cards stands behind every purchase with transparent grading details and honest condition notes.",
+      "community": "Poki Cards is proud to support the Medford collecting community with fair trades, honest pricing, and a passion for the hobby that shows in every transaction.",
+      "localExpertise": "Serving collectors throughout Medford and the greater Rogue Valley, Poki Cards understands what local collectors and online buyers need. Our ecommerce platform makes it easy to browse inventory, compare prices, and order from anywhere in Oregon with confidence."
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Inventory",
+        "description": "Every Pokemon card we list — from sealed product to graded singles — is authenticated and condition-checked before it ever reaches our Medford ecommerce catalog."
+      },
+      {
+        "title": "Seamless Online Ordering",
+        "description": "Our ecommerce platform makes buying Pokemon cards in Medford effortless, with secure checkout, real-time stock, and tracked shipping across Oregon."
+      },
+      {
+        "title": "Fair, Transparent Pricing",
+        "description": "We price against current market data so Medford collectors always pay fair value — no inflated markups, no surprises at checkout."
+      },
+      {
+        "title": "Dedicated Local Support",
+        "description": "Questions about a card, an order, or a trade? Our Oregon-based team provides responsive, knowledgeable client care tailored to Medford collectors."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/218a0ef529377af1.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/218a0ef529377af1.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon Card Sales/Ecommerce Medford — Pokemon Card Sales/Ecommerce in Medford\nPrimary",
+    "firstH2": "Why Choose Poki Cards for Pokemon Card Sales/Ecommerce Medford",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-medford",
+        "name": "Pokemon Card Sales/Ecommerce Medford — Pokemon Card Sales/Ecommerce in Medford\nPrimary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Discover pokemon card sales/ecommerce medford with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+        "serviceType": "pokemon card sales/ecommerce medford"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards to customers in Medford, Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships quickly and securely to Medford and all of Oregon, with tracked packaging that protects your cards in transit. Local pickup options may also be available — contact us for details.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are the Pokemon cards you sell authentic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Every card in our ecommerce inventory is verified for authenticity and inspected for condition before listing, so Medford buyers can order with complete confidence.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I sell or trade my Pokemon cards with Poki Cards in Medford?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We buy and trade Pokemon cards from Medford collectors. Reach out through our contact page with details about your collection and we'll provide a fair, market-based offer.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What kinds of Pokemon products do you offer online?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our ecommerce catalog includes sealed booster boxes and packs, individual singles, graded slabs, and specialty releases — with new inventory added regularly for Medford collectors.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Discover pokemon card sales/ecommerce medford with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now."
+      }
+    ],
+    "metaTitle": "Pokemon Card Sales/Ecommerce Medford by Poki Cards |...",
+    "keywordDensity": 0.79,
+    "primaryKeyword": "pokemon card sales/ecommerce medford",
+    "metaDescription": "Discover pokemon card sales/ecommerce medford with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-28T04:51:51.373Z"
+}

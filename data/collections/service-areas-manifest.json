@@ -1,0 +1,98 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": false,
+  "generatedAt": "2026-11-28T04:53:00.308Z",
+  "posts": [
+    {
+      "id": "40e1ed20-bb64-4d11-a692-596541e2c32f",
+      "title": "Pokemon Card Sales/Ecommerce Oregon — Pokemon Card Sales/Ecommerce in Oregon\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-oregon",
+      "url": "/pokemon-card-sales-ecommerce-oregon",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/7e7067e3f5678ea9.jpg",
+      "updatedAt": "2026-11-28T04:51:29.630Z"
+    },
+    {
+      "id": "d4b88911-bbc9-4510-91e5-21ba02010713",
+      "title": "Pokemon Card Sales/Ecommerce Eugene — Pokemon Card Sales/Ecommerce in Eugene\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-eugene",
+      "url": "/pokemon-card-sales-ecommerce-eugene",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/c83d6e4ce40b2e0a.jpg",
+      "updatedAt": "2026-11-28T04:50:47.933Z"
+    },
+    {
+      "id": "2bcc19f8-0756-435b-9e62-6f66ac7ceb31",
+      "title": "Pokemon Card Sales/Ecommerce Salem — Pokemon Card Sales/Ecommerce in Salem\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-salem",
+      "url": "/pokemon-card-sales-ecommerce-salem",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/eaa50d65088e838c.jpg",
+      "updatedAt": "2026-11-28T04:51:06.784Z"
+    },
+    {
+      "id": "496b8f2c-38fa-4ec0-8ef8-6c14a0c11f44",
+      "title": "Pokemon Card Sales/Ecommerce Portland — Pokemon Card Sales/Ecommerce in Portland\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-portland",
+      "url": "/pokemon-card-sales-ecommerce-portland",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/06ecc2b8a97e4211.jpg",
+      "updatedAt": "2026-11-28T04:51:14.050Z"
+    },
+    {
+      "id": "8bd94a45-f959-4d73-a037-97bbebb4a513",
+      "title": "Pokemon Card Sales/Ecommerce Hillsboro — Pokemon Card Sales/Ecommerce in Hillsboro\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-hillsboro",
+      "url": "/pokemon-card-sales-ecommerce-hillsboro",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/a92fb7b9d2c9b5f1.jpg",
+      "updatedAt": "2026-11-28T04:51:23.367Z"
+    },
+    {
+      "id": "f33e2d5e-a6eb-48c0-aa04-2d925b1ffb99",
+      "title": "Pokemon Card Sales/Ecommerce Bend — Pokemon Card Sales/Ecommerce in Bend\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-bend",
+      "url": "/pokemon-card-sales-ecommerce-bend",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/a489a2cc4406b1c4.jpg",
+      "updatedAt": "2026-11-28T04:51:31.227Z"
+    },
+    {
+      "id": "51b950c1-dd36-420e-a07e-21bcd7bca8e7",
+      "title": "Pokemon Card Sales/Ecommerce Beaverton — Pokemon Card Sales/Ecommerce in Beaverton\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-beaverton",
+      "url": "/pokemon-card-sales-ecommerce-beaverton",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/64ebbe311596b103.jpg",
+      "updatedAt": "2026-11-28T04:51:51.389Z"
+    },
+    {
+      "id": "2c2c0584-3275-47c4-a97d-9551a37c8f50",
+      "title": "Pokemon Card Sales/Ecommerce Medford — Pokemon Card Sales/Ecommerce in Medford\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-medford",
+      "url": "/pokemon-card-sales-ecommerce-medford",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/218a0ef529377af1.jpg",
+      "updatedAt": "2026-11-28T04:51:51.373Z"
+    },
+    {
+      "id": "13050b87-4eeb-4b97-9df8-db034f1cd30b",
+      "title": "Pokemon Card Sales/Ecommerce Springfield — Pokemon Card Sales/Ecommerce in Springfield\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-springfield",
+      "url": "/pokemon-card-sales-ecommerce-springfield",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/4ba1a24212d94677.jpg",
+      "updatedAt": "2026-11-28T04:52:00.293Z"
+    },
+    {
+      "id": "ceb8da0a-c596-40d2-9732-4abc62c657c3",
+      "title": "Pokemon Card Sales/Ecommerce Corvallis — Pokemon Card Sales/Ecommerce in Corvallis\nPrimary",
+      "slug": "pokemon-card-sales-ecommerce-corvallis",
+      "url": "/pokemon-card-sales-ecommerce-corvallis",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/06e3ac471086f99e.jpg",
+      "updatedAt": "2026-11-28T04:52:55.425Z"
+    }
+  ]
+}

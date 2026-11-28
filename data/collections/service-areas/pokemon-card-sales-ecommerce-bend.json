@@ -1,0 +1,139 @@
+{
+  "id": "f33e2d5e-a6eb-48c0-aa04-2d925b1ffb99",
+  "title": "Pokemon Card Sales/Ecommerce Bend — Pokemon Card Sales/Ecommerce in Bend\nPrimary",
+  "slug": "pokemon-card-sales-ecommerce-bend",
+  "primaryKeyword": "pokemon card sales/ecommerce bend",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Collection in Bend Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to shop verified Pokemon cards with a team that puts Bend collectors first? Browse our store or reach out and let Poki Cards help you find exactly what you're looking for."
+    },
+    "faqs": [
+      {
+        "answer": "Yes! Poki Cards ships our full inventory of Pokemon cards and sealed products to Bend and throughout Central Oregon, with order tracking included on every purchase.",
+        "question": "Do you ship Pokemon cards to Bend, Oregon?"
+      },
+      {
+        "answer": "Every card we sell is inspected for authenticity and condition before listing. We stand behind our verified standards and offer responsive support if you ever have a concern.",
+        "question": "How do I know the cards I buy are authentic?"
+      },
+      {
+        "answer": "Absolutely. Tell our team what chase card, graded card, or set you're looking for, and we'll help you track it down through our inventory and sourcing network.",
+        "question": "Can Poki Cards help me find a specific rare card?"
+      },
+      {
+        "answer": "",
+        "question": "We work with local collectors looking to sell or trade. Contact us with details about your collection and we'll provide a fair, transparent evaluation."
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon Card Sales/Ecommerce Bend — Pokemon Card Sales/Ecommerce in Bend\nPrimary",
+      "subheadline": "Poki Cards delivers trusted Pokemon card sales and ecommerce service to collectors and sellers throughout Bend, Oregon. Shop verified cards with confidence and enjoy dedicated local client care."
+    },
+    "slots": {
+      "local_overview": "Bend's thriving collectibles scene deserves a partner who understands the hobby. From Central Oregon collectors seeking graded cards to gamers looking for sealed products and booster boxes, Poki Cards brings a curated inventory and ecommerce experience that makes buying Pokemon cards in Bend simple, safe, and rewarding.",
+      "intro_paragraph": "Poki Cards is proud to serve Bend, Oregon with premier Pokemon card sales and ecommerce solutions. Whether you're a seasoned collector hunting rare singles or a new fan building your first deck, our online store offers verified authentic Pokemon cards, fast shipping, and personalized support tailored to the Bend community.",
+      "closing_paragraph": "Poki Cards is committed to being Bend's most trusted source for Pokemon card sales and ecommerce. With verified inventory, fair pricing, and dedicated client care, we make growing your collection effortless and enjoyable.",
+      "why_local_matters": "Choosing a local Bend-focused seller means faster response times, regional market knowledge, and a team that genuinely cares about the Central Oregon collecting community. Poki Cards combines hometown service with the convenience of a full-featured online store.",
+      "process_description": "Getting started is easy. Browse our online catalog, add your desired Pokemon cards to your cart, and complete a secure checkout. Orders shipping to Bend are processed quickly, and our team is available to answer questions about card conditions, values, and set availability every step of the way.",
+      "service_explanation": "Our Pokemon card sales/ecommerce service in Bend covers everything from individual card purchases and set completion assistance to bulk order fulfillment. Every card listed in our store is inspected for authenticity and condition, and our ecommerce platform provides transparent pricing, secure checkout, and order tracking."
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Inventory",
+        "description": "Every Pokemon card sold to Bend customers is inspected for authenticity and condition, so you can shop singles, sealed products, and graded cards with complete confidence."
+      },
+      {
+        "title": "Seamless Ecommerce Experience",
+        "description": "Our online store makes Pokemon card sales easy for Bend collectors with secure checkout, transparent pricing, order tracking, and fast fulfillment."
+      },
+      {
+        "title": "Dedicated Local Client Care",
+        "description": "Our team understands the Bend and Central Oregon collecting community, offering personalized recommendations and responsive support for every order."
+      },
+      {
+        "title": "Rare Cards & Set Completion",
+        "description": "From chase cards and vintage favorites to the newest sets, Poki Cards helps Bend collectors track down hard-to-find Pokemon cards and complete their collections."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/a489a2cc4406b1c4.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/a489a2cc4406b1c4.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon Card Sales/Ecommerce Bend — Pokemon Card Sales/Ecommerce in Bend\nPrimary",
+    "firstH2": "Why Choose Poki Cards for Pokemon Card Sales/Ecommerce Bend",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-bend",
+        "name": "Pokemon Card Sales/Ecommerce Bend — Pokemon Card Sales/Ecommerce in Bend\nPrimary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Discover pokemon card sales/ecommerce bend with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Contact us now.",
+        "serviceType": "pokemon card sales/ecommerce bend"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards to Bend, Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes! Poki Cards ships our full inventory of Pokemon cards and sealed products to Bend and throughout Central Oregon, with order tracking included on every purchase.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I know the cards I buy are authentic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every card we sell is inspected for authenticity and condition before listing. We stand behind our verified standards and offer responsive support if you ever have a concern.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can Poki Cards help me find a specific rare card?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Tell our team what chase card, graded card, or set you're looking for, and we'll help you track it down through our inventory and sourcing network.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "We work with local collectors looking to sell or trade. Contact us with details about your collection and we'll provide a fair, transparent evaluation.",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Detailed answer information.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Discover pokemon card sales/ecommerce bend with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Contact us now."
+      }
+    ],
+    "metaTitle": "Poki Cards: Pokemon Card Sales/Ecommerce Bend (HQ) |...",
+    "keywordDensity": 0.68,
+    "primaryKeyword": "pokemon card sales/ecommerce bend",
+    "metaDescription": "Discover pokemon card sales/ecommerce bend with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Contact us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-28T04:51:31.227Z"
+}

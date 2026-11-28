@@ -1,0 +1,140 @@
+{
+  "id": "51b950c1-dd36-420e-a07e-21bcd7bca8e7",
+  "title": "Pokemon Card Sales/Ecommerce Beaverton — Pokemon Card Sales/Ecommerce in Beaverton\nPrimary",
+  "slug": "pokemon-card-sales-ecommerce-beaverton",
+  "primaryKeyword": "pokemon card sales/ecommerce beaverton",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Beaverton Pokemon Card Order Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Ready to buy or sell Pokemon cards in Beaverton? Contact Poki Cards now for verified inventory, fair buylist quotes, and dedicated client care."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships quickly and securely to all of Beaverton and the greater Portland metro area, with protective packaging on every order.",
+        "question": "Do you ship Pokemon cards to Beaverton, Oregon?"
+      },
+      {
+        "answer": "Absolutely. Beaverton sellers can request a free quote online, send in their cards, and receive competitive payment based on current market values.",
+        "question": "Can I sell my Pokemon card collection through your ecommerce platform?"
+      },
+      {
+        "answer": "Every card we sell is verified for authenticity, and condition or grading descriptions are always honest and transparent before you buy.",
+        "question": "Are your cards authentic and accurately graded?"
+      },
+      {
+        "answer": "We offer singles, graded cards, booster packs and boxes, ETBs, and other sealed product from current and classic Pokemon TCG sets.",
+        "question": "What products are available for pokemon card sales/ecommerce beaverton?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Pokemon Card Sales/Ecommerce Beaverton — Pokemon Card Sales/Ecommerce in Beaverton\nPrimary",
+      "subheadline": "Poki Cards brings trusted Pokemon card sales and ecommerce to Beaverton, Oregon. Shop verified singles, sealed product, and collections with fast shipping and dedicated client care."
+    },
+    "slots": {
+      "process_body": "Browse our online catalog, place your order, and receive expertly packaged cards at your Beaverton doorstep. Selling to us is just as easy — request a quote, ship or drop off your cards, and get paid promptly at competitive market rates.",
+      "intro_paragraph": "Looking for reliable pokemon card sales/ecommerce beaverton? Poki Cards serves collectors and players throughout Beaverton, Oregon with a curated inventory of graded cards, singles, booster boxes, and sealed product. Every listing is verified for authenticity and condition, so you can buy and sell with total confidence.",
+      "process_heading": "How Pokemon Card Sales/Ecommerce Works in Beaverton",
+      "local_section_body": "From Cedar Hills to Downtown Beaverton, Poki Cards supports the local TCG community with seamless online ordering and dependable delivery across Oregon. Whether you're chasing a chase card from the latest set or liquidating a longtime collection, our Beaverton-focused service makes pokemon card sales/ecommerce simple and secure.",
+      "trust_section_body": "Poki Cards inspects every card for authenticity, centering, and condition before it ever reaches your collection. Our Beaverton customers rely on transparent pricing, honest grading descriptions, and dedicated client care from order to delivery.",
+      "local_section_heading": "Serving Beaverton Collectors and Players",
+      "trust_section_heading": "Verified Standards You Can Trust"
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Inventory",
+        "description": "Every card sold to Beaverton customers is inspected for authenticity and condition, from raw singles to graded slabs and sealed product."
+      },
+      {
+        "title": "Seamless Online Ordering",
+        "description": "Our ecommerce platform makes buying Pokemon cards in Beaverton easy, with secure checkout, real-time stock, and fast Oregon shipping."
+      },
+      {
+        "title": "Competitive Buylist Rates",
+        "description": "Selling your collection? Poki Cards offers transparent, market-based payouts for Beaverton sellers with quick quotes and prompt payment."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Questions about a card, set, or order? Our team provides personalized support to every Beaverton collector and player."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/64ebbe311596b103.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/64ebbe311596b103.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon Card Sales/Ecommerce Beaverton — Pokemon Card Sales/Ecommerce in Beaverton\nPrimary",
+    "firstH2": "Why Choose Poki Cards for Pokemon Card Sales/Ecommerce Beaverton",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-beaverton",
+        "name": "Pokemon Card Sales/Ecommerce Beaverton — Pokemon Card Sales/Ecommerce in Beaverton\nPrimary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Discover pokemon card sales/ecommerce beaverton with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+        "serviceType": "pokemon card sales/ecommerce beaverton"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards to Beaverton, Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships quickly and securely to all of Beaverton and the greater Portland metro area, with protective packaging on every order.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I sell my Pokemon card collection through your ecommerce platform?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Beaverton sellers can request a free quote online, send in their cards, and receive competitive payment based on current market values.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are your cards authentic and accurately graded?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every card we sell is verified for authenticity, and condition or grading descriptions are always honest and transparent before you buy.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What products are available for pokemon card sales/ecommerce beaverton?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We offer singles, graded cards, booster packs and boxes, ETBs, and other sealed product from current and classic Pokemon TCG sets.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Discover pokemon card sales/ecommerce beaverton with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now."
+      }
+    ],
+    "metaTitle": "Pokemon Card Sales/Ecommerce Beaverton: Poki Cards |...",
+    "keywordDensity": 2.56,
+    "primaryKeyword": "pokemon card sales/ecommerce beaverton",
+    "metaDescription": "Discover pokemon card sales/ecommerce beaverton with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-28T04:51:51.389Z"
+}

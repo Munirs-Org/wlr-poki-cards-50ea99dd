@@ -1,0 +1,138 @@
+{
+  "id": "13050b87-4eeb-4b97-9df8-db034f1cd30b",
+  "title": "Pokemon Card Sales/Ecommerce Springfield — Pokemon Card Sales/Ecommerce in Springfield\nPrimary",
+  "slug": "pokemon-card-sales-ecommerce-springfield",
+  "primaryKeyword": "pokemon card sales/ecommerce springfield",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Start Your Pokemon Card Order in Springfield Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Poki Cards",
+      "description": "Ready to buy or sell? Contact Poki Cards for trusted pokemon card sales/ecommerce springfield and get expert help from a team that treats every collection like their own."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Poki Cards ships all pokemon card sales/ecommerce springfield orders directly to Springfield and surrounding Oregon communities with tracked, protective packaging on every order.",
+        "question": "Do you ship Pokemon cards to Springfield, Oregon?"
+      },
+      {
+        "answer": "Every card we list is verified by our team for authenticity and accurately graded for condition before it goes live in our Springfield ecommerce catalog.",
+        "question": "How do I know the cards I buy are authentic?"
+      },
+      {
+        "answer": "Absolutely. Submit your card list through our contact page and we'll provide a fair market quote, with quick payment once your cards arrive and pass verification.",
+        "question": "Can I sell my Pokemon card collection in Springfield?"
+      },
+      {
+        "answer": "In addition to singles, we carry sealed booster packs, elite trainer boxes, graded slabs, and accessories for collectors and players throughout Springfield.",
+        "question": "What products do you offer beyond single cards?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Poki Cards",
+      "headline": "Pokemon Card Sales/Ecommerce Springfield — Pokemon Card Sales/Ecommerce in Springfield\nPrimary",
+      "subheadline": "Poki Cards brings trusted pokemon card sales/ecommerce springfield to collectors and players across Springfield, Oregon. Shop verified singles, sealed product, and graded cards with fast, secure delivery."
+    },
+    "slots": {
+      "intro": "Welcome to Poki Cards, Springfield's destination for pokemon card sales/ecommerce springfield. Whether you're hunting a chase card, building a competitive deck, or investing in sealed product, our online storefront makes buying and selling Pokemon cards simple, safe, and transparent for collectors throughout Springfield and the greater Oregon area.",
+      "process": "Our pokemon card sales/ecommerce springfield process is built around trust. Browse our live online catalog, add cards to your cart, and check out with encrypted payment processing. Every order is inspected, sleeved, and shipped from our Oregon facility with tracking on every package.",
+      "selling": "Looking to sell? Springfield sellers can request a quote on their collection in minutes. Submit your card list, receive a fair market offer based on current TCG pricing, and get paid quickly once your cards arrive and pass verification.",
+      "localOverview": "Springfield collectors deserve a marketplace that understands the local scene. Poki Cards serves the Springfield community with a curated inventory of Pokemon TCG singles, booster packs, elite trainer boxes, and graded slabs — all verified for authenticity before they ever reach your door.",
+      "servicePromise": "Poki Cards stands behind every transaction with verified standards and dedicated client care. Our Springfield customers get honest grading descriptions, accurate condition notes, and responsive support from real collectors who know the hobby."
+    },
+    "features": [
+      {
+        "title": "Verified Authentic Inventory",
+        "description": "Every card in our pokemon card sales/ecommerce springfield catalog is inspected for authenticity and condition, so Springfield buyers can order with total confidence."
+      },
+      {
+        "title": "Fast Secure Ecommerce Shipping",
+        "description": "Orders ship from our Oregon facility in protective packaging with tracking, reaching Springfield collectors quickly and safely every time."
+      },
+      {
+        "title": "Fair Collection Buyouts",
+        "description": "Selling in Springfield? Get a transparent, market-based offer on your Pokemon cards with fast payout once verification is complete."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Our knowledgeable team answers questions about sets, values, and grading, giving Springfield customers personalized support at every step."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/4ba1a24212d94677.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/4ba1a24212d94677.jpg",
+  "seoMetadata": {
+    "h1": "Pokemon Card Sales/Ecommerce Springfield — Pokemon Card Sales/Ecommerce in Springfield\nPrimary",
+    "firstH2": "Why Choose Poki Cards for Pokemon Card Sales/Ecommerce Springfield",
+    "schemas": [
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app/pokemon-card-sales-ecommerce-springfield",
+        "name": "Pokemon Card Sales/Ecommerce Springfield — Pokemon Card Sales/Ecommerce in Springfield\nPrimary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Poki Cards",
+          "@type": "LocalBusiness",
+          "telephone": "1234 123 1234"
+        },
+        "description": "Discover pokemon card sales/ecommerce springfield with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+        "serviceType": "pokemon card sales/ecommerce springfield"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you ship Pokemon cards to Springfield, Oregon?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Poki Cards ships all pokemon card sales/ecommerce springfield orders directly to Springfield and surrounding Oregon communities with tracked, protective packaging on every order.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I know the cards I buy are authentic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every card we list is verified by our team for authenticity and accurately graded for condition before it goes live in our Springfield ecommerce catalog.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I sell my Pokemon card collection in Springfield?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Submit your card list through our contact page and we'll provide a fair market quote, with quick payment once your cards arrive and pass verification.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What products do you offer beyond single cards?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "In addition to singles, we carry sealed booster packs, elite trainer boxes, graded slabs, and accessories for collectors and players throughout Springfield.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-poki-cards-50ea99dd.vercel.app",
+        "name": "Poki Cards",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "1234 123 1234",
+        "description": "Discover pokemon card sales/ecommerce springfield with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now."
+      }
+    ],
+    "metaTitle": "Pokemon Card Sales/Ecommerce Springfield | Poki HQ |...",
+    "keywordDensity": 5.46,
+    "primaryKeyword": "pokemon card sales/ecommerce springfield",
+    "metaDescription": "Discover pokemon card sales/ecommerce springfield with Poki Cards. Featuring verified standards and dedicated client care in Oregon. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-28T04:52:00.293Z"
+}
